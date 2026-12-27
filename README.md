@@ -230,9 +230,9 @@ Layout:
       A Herdr plugin: your open Markdown tasks, always on screen and in your order.
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
-      <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
-      A local voice agent for Windows: ask it where something is and it shows you.
+      <a href="https://github.com/CrisLottz/homo-discens"><img src="https://raw.githubusercontent.com/CrisLottz/homo-discens/main/docs/brand/homo-discens_social_preview.jpg" alt="Homo Discens"></a><br>
+      <a href="https://github.com/CrisLottz/homo-discens"><b>Homo Discens</b></a><br>
+      Answer about twenty questions and see everything you know grow out of a human body.
     </td>
   </tr>
 </table>
