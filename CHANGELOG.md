@@ -6,6 +6,8 @@ Versions are `MAJOR.MINOR.PATCH`. Each one is a GitHub release tagged with the b
 
 ## Unreleased
 
+- The logo and the social preview card have a style of their own: an old star atlas (#35).
+
 ## 0.3.2 — 2026-12-26 · Passes the directory's review
 
 - **Needs Obsidian 1.7.2** or newer, the version that added the way the plugin focuses its tab. Older versions keep getting 0.3.1 (#30).
